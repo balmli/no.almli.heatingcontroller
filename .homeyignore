@@ -11,3 +11,5 @@ image.xcf
 CLAUDE.md
 specs/*
 .claude/
+AGENTS.md
+.github/
