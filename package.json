@@ -3,31 +3,31 @@
   "version": "1.0.0",
   "description": "Heating Controller with utility prices from Nordpoolspot",
   "main": "app.ts",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "build": "tsc",
-    "xx_pretest": "eslint --ignore-path .gitignore app.js lib drivers test",
     "test": "env TS_NODE_COMPILER_OPTIONS='{\"module\": \"commonjs\" }' mocha -r ts-node/register 'test/**/*.js'",
     "posttest": "homey app validate"
   },
   "author": "Bjørnar Almli",
   "license": "ISC",
   "dependencies": {
-    "@balmli/homey-logger": "^1.0.0",
-    "@balmli/homey-utility-prices": "2.0.1",
-    "@balmli/homey-utility-prices-client": "^1.0.0"
+    "@balmli/homey-logger": "^1.1.0",
+    "@balmli/homey-utility-prices": "^2.1.1",
+    "@balmli/homey-utility-prices-client": "^1.1.0"
   },
   "devDependencies": {
-    "@tsconfig/node12": "^1.0.9",
+    "@tsconfig/node24": "^24.0.6",
     "@types/chai": "^4.3.0",
     "@types/homey": "npm:homey-apps-sdk-v3-types@^0.3.3",
-    "@types/mocha": "^9.1.0",
-    "@types/node": "^16.11.12",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.19.4",
     "chai": "^4.3.6",
     "chai-datetime": "^1.8.0",
-    "eslint": "^7.32.0",
-    "eslint-config-athom": "^3.0.1",
-    "mocha": "^9.2.0",
+    "mocha": "^12.0.3",
     "ts-node": "^10.4.0",
-    "typescript": "^4.5.4"
+    "typescript": "^5.9.3"
   }
 }
