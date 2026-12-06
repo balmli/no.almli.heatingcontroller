@@ -147,6 +147,6 @@ Node.js 24, matching the Homey runtime (specified in `.nvmrc` and `engines`)
 ## TypeScript Configuration
 
 - Extends `@tsconfig/node24`
-- Outputs to `build/` directory
+- Outputs to `.homeybuild/` (required by the Homey CLI)
 - Allows JavaScript files
 - Path alias for local `@balmli/homey-utility-prices` dependency
