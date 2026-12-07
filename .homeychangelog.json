@@ -1,4 +1,7 @@
 {
+  "1.15.2": {
+    "en": "Maintenance update with internal improvements for better stability."
+  },
   "1.15.1": {
     "en": "Added support for 15 minute prices."
   },
