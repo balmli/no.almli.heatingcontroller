@@ -127,7 +127,7 @@ Device settings control:
 
 The app has no unit tests of its own. Price fetching and logic live in the `@balmli/homey-*` npm packages, which have their own tests. Run `npm run build` and `npm run validate` to check changes.
 
-GitHub Actions (`.github/workflows/validate.yml`) installs, builds and runs Homey `publish`-level validation on pushes to `main` and on pull requests.
+GitHub Actions (`.github/workflows/validate.yml`) installs, builds and runs Homey `publish`-level validation on pushes to `main` and on pull requests. It calls the shared workflow `homey-app.yml` in https://github.com/balmli/.github, which also audits production dependencies (`npm audit --omit=dev --audit-level=high`). Change the shared checks there, not in this repository.
 
 ## Releasing
 
