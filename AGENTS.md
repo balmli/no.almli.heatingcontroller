@@ -126,7 +126,7 @@ Device settings control:
 
 ## Testing
 
-Tests in `test2/` focus on Nordpool price fetching for different regions and call the live API, so they are not part of CI.
+The app has no unit tests of its own. Price fetching and logic live in the `@balmli/homey-*` npm packages, which have their own tests. Run `npm run build` and `npm run validate` to check changes.
 
 GitHub Actions (`.github/workflows/validate.yml`) installs, builds and runs Homey `publish`-level validation on pushes to `main` and on pull requests.
 

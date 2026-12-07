@@ -5,8 +5,6 @@
 *.iml
 docs/*
 scripts/*
-test/*
-test2/*
 image.xcf
 CLAUDE.md
 specs/*
