@@ -1,6 +1,6 @@
 {
   "1.15.2": {
-    "en": "Maintenance release: dependencies moved from GitHub Packages to npmjs, updated to Node.js 24, updated development dependencies."
+    "en": "Maintenance update with internal improvements for better stability."
   },
   "1.15.1": {
     "en": "Added support for 15 minute prices."

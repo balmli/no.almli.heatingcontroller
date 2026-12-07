@@ -282,7 +282,7 @@ Please report issues on the [community forum page](https://community.homey.app/t
 
 #### 1.15.2
 
-- Maintenance release: dependencies moved to npmjs, Node.js 24, updated development dependencies
+- Maintenance update with internal improvements for better stability
 
 #### 1.15.1
 
