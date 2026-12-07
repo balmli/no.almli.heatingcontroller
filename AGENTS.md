@@ -52,10 +52,9 @@ homey app run
 All `@balmli/*` packages are installed from the public npm registry (npmjs.org). Do not add GitHub Packages registries or tokens to `.npmrc`.
 
 **@balmli/homey-utility-prices**
-- Installed from npmjs; `tsconfig.json` also maps it to a sibling `../node-homey-utility-prices` checkout when one exists (TypeScript falls back to `node_modules` otherwise)
+- Installed from npmjs and resolved from `node_modules`. Do not add a `tsconfig.json` `paths` mapping to a sibling `../node-homey-utility-prices` checkout: a built sibling brings its own `@types/homey` and breaks `tsc`. To try local changes, use `npm pack` and install the tarball.
 - Provides price fetching, comparison, and heating logic
 - Key exports: `PriceFetcher`, `PriceComparer`, `PriceApi`, `heating` module
-- Path alias configured in `tsconfig.json`
 
 **@balmli/homey-utility-prices-client**
 - Client for communicating with Utility Bill Homey app
@@ -149,4 +148,4 @@ Node.js 24, matching the Homey runtime (specified in `.nvmrc` and `engines`)
 - Extends `@tsconfig/node24`
 - Outputs to `.homeybuild/` (required by the Homey CLI)
 - Allows JavaScript files
-- Path alias for local `@balmli/homey-utility-prices` dependency
+- No `paths` aliases: all packages resolve from `node_modules`
