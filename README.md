@@ -280,6 +280,10 @@ Please report issues on the [community forum page](https://community.homey.app/t
 
 ### Release Notes:
 
+#### 1.15.2
+
+- Maintenance release: dependencies moved to npmjs, Node.js 24, updated development dependencies
+
 #### 1.15.1
 
 - Added support for 15 minute prices
