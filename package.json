@@ -20,7 +20,7 @@
   "devDependencies": {
     "@tsconfig/node24": "^24.0.6",
     "@types/homey": "npm:homey-apps-sdk-v3-types@^0.3.12",
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "typescript": "^5.9.3"
   }
 }
